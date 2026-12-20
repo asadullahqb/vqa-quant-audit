@@ -1,0 +1,6 @@
+# Deployment limits checked across every held-out seed (42, 101, 202).
+min_overall_acc: 0.95
+min_ocr_digit_acc: 0.94
+max_mean_kl: 0.02
+max_size_mb: 2.2
+max_latency_p95_ms: 3.0
